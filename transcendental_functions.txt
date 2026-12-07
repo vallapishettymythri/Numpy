@@ -1,0 +1,11 @@
+Transcendenta Functions:
+1) log- np.log 
+it has 3 types of logs
+    i.  natural log-->base e
+    ii. base10-->base 10
+    iii.base2--->base 2
+2) np.sin()
+3) np.cos()
+4) np.exp()-exponential
+5) np.tanh-activation functions
+
