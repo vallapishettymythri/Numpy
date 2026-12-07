@@ -1,0 +1,8 @@
+Reduction Functions-
+1) np.sum(arr)- sum of the array
+2) np.product(arr)-product of the array
+3) np.max()-maximum element in the array
+4) np.min()-minimum element in the array
+5) np.cumsum()-calculates commulative sum of an array
+6) np.argmin()-index of the smallest element
+7) np.argmax()-index of the largest element
