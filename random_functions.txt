@@ -1,0 +1,10 @@
+Random Functions:
+1) np.arange(start,end,step-size)- Creating numpy array using function. It works 
+has for loop.
+2) np.random.rand()-It will give the random values betwene 0 and 1
+as per uniform distribution. 
+3)np.random.randn()- It will give random values as per the standard 
+normal distribution.
+4) np.random.randint()-Gives a number which is random integer
+np.random,randint(a,b,size)
+5)np.random.choice()-Gives random number from a set of numbers
