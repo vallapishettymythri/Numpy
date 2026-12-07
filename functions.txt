@@ -1,0 +1,9 @@
+Functions-
+type()- Gives the type 
+ndim-Shows the dimension of array
+dtype-gives bytes
+shape-order of the matrix or vector
+we can acess elements using fancy indexing 
+eg: aa[1,1]
+
+Numpy supports vectorization.
