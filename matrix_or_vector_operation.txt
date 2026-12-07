@@ -1,0 +1,6 @@
+Matrix or Vector operations:
+1) + - additing of two arrays
+2) - - subtraction of two arrays
+3) * - multiplication of two arrays
+4) @ - conventional matrix multiplication
+5) dot- element wise multiplication and addition.
