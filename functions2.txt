@@ -1,0 +1,8 @@
+Functions-
+1)np.linspace()- creates an array of evenly spaced numbers over a 
+specified interval.
+2)np.zeroes()-Gives the array of zeroes
+3)np.astype()- converts from one data type to another
+4)np.eye()-Identity Matrix
+5)np.ones()-A matrix of 1's
+6)np.diag()-it returns diagnals
